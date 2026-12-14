@@ -4,7 +4,7 @@ from agentforge.agents import Agent, ExecutorAgent, PlannerAgent, ResearcherAgen
 from agentforge.backends import LLMBackend, OpenAICompatibleBackend, RuleBasedBackend
 from agentforge.blackboard import Blackboard
 from agentforge.orchestrator import Orchestrator
-from agentforge.tools import SandboxError, SandboxedReader, SafeCalculator, TextTools
+from agentforge.tools import SafeCalculator, SandboxedReader, SandboxError, TextTools
 
 __version__ = "0.1.0"
 

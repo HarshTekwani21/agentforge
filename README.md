@@ -1,5 +1,7 @@
 # AgentForge — Multi-Agent Task System
 
+[![CI](https://github.com/HarshTekwani21/agentforge/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshTekwani21/agentforge/actions/workflows/ci.yml) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Planner → Researcher → Executor → Reviewer**, with a shared blackboard,
 an AST-based safe calculator, a bundled offline corpus, and a pluggable
 LLM backend. 100% original code, standard library only, runs fully offline.
