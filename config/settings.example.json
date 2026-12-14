@@ -1,0 +1,6 @@
+{
+  "backend": "rule-based",
+  "llm_base_url": "http://localhost:1234/v1",
+  "llm_model": "your-model-name",
+  "doc_corpus_dir": "docs"
+}
